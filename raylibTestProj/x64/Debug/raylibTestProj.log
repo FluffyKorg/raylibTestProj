@@ -1,0 +1,8 @@
+﻿  main.cpp
+C:\CPP\raylibTestProj\main.cpp(19,30): warning C4244: return: преобразование "int" в "float", возможна потеря данных
+C:\CPP\raylibTestProj\main.cpp(57,16): warning C4244: инициализация: преобразование "float" в "int", возможна потеря данных
+C:\CPP\raylibTestProj\main.cpp(58,16): warning C4244: инициализация: преобразование "float" в "int", возможна потеря данных
+C:\CPP\raylibTestProj\main.cpp(103,28): warning C4244: инициализация: преобразование "float" в "int", возможна потеря данных
+C:\CPP\raylibTestProj\main.cpp(104,28): warning C4244: инициализация: преобразование "float" в "int", возможна потеря данных
+LINK : warning LNK4098: библиотека по умолчанию "MSVCRT" конфликтует с использованием других библиотек; используйте /NODEFAULTLIB:library
+  raylibTestProj.vcxproj -> C:\CPP\raylibTestProj\x64\Debug\raylibTestProj.exe
